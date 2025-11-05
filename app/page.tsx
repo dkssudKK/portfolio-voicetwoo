@@ -11,8 +11,7 @@ import Footer from "@/components/footer"
 // Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger)
 
-// Home page component
-
+// Home page component - Root route handler
 export default function Home() {
   const heroRef = useRef<HTMLDivElement>(null)
   const headlineRef = useRef<HTMLHeadingElement>(null)
@@ -406,3 +405,5 @@ export default function Home() {
     </div>
   )
 }
+
+// Root page export
